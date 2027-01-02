@@ -17,7 +17,7 @@
   "author": "Nicoletta",
   "license": "MIT",
   "dependencies": {
-    "js-yaml": "^4.4.0",
+    "js-yaml": "^4.4.1",
     "marked": "^11.2.0"
   },
   "devDependencies": {
